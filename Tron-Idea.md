@@ -12,5 +12,15 @@
   * Powerups?
 * When player joins, starts above map falling towards ground while seeing map being generated
 
+## Classes
+### Assault
+* 
+### Support
+* 
+### Sniper
+* 
+### Tank
+
+
  
 
