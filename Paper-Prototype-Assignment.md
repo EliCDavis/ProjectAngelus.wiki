@@ -25,36 +25,32 @@ If a player decides to use a special ability they must select a player to use it
 # Class specs
 
 * Assault
-  * Health - 100
+  * Health - 10
   * Damage - 10
-  * Weapon range - 3
+  * Weapon range - 15
   * Movement speed - 10
   * Jump Height - 3  (Gonna need another way to kill snipers)
-  * Special abilities - Unknown
 
 * Tank
-  * Health - 200
+  * Health - 20
   * Damage - 2
-  * Weapon range - 1
-  * Movement speed - 2
+  * Weapon range - 8
+  * Movement speed - 7
   * Jump Height - 0
-  * Special abilities - Shield
 
 * Sniper
-  * Health - 50
+  * Health - 5
   * Damage - 20
   * Weapon range - 6
   * Movement speed - 15
   * Jump Height - 3
-  * Special abilities - Crit damage
 
 * Support
-  * Health - 50
+  * Health - 5
   * Damage - 5
   * Weapon range - 3
   * Movement speed - 15
   * Jump Height - 2
-  * Special abilities - Heal other players
 
 Was it decided to only use two classes for simplicity?
 
