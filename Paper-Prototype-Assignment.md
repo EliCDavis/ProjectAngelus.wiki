@@ -8,8 +8,6 @@ Our goal with this prototype is to create an interesting yet balanced **map** fo
 
 # Rules
 
-Iv seen some things .... and stuff man!
-
 ## Map
 
 The map is represented as a square grid (can change to hex grid). White squares are ground level, green squares are lowest in height, blue squares are medium in heights and brown squares are highest height. Depending on the players class will determine if the player can jump to that height. No player can shoot though a wall if both players are on the same level and the wall is between them. 
@@ -18,45 +16,15 @@ The map is represented as a square grid (can change to hex grid). White squares 
 
 If a player is on the ground and another player on a higher level, lets say 1 the player on the ground can roll dice for a chance to hit the player on the upper layer. The higher the level the less chance of hitting that player. A jump counts for however high the jump is, in turns. (I just thought of this based off of the article Josh linked. We don't have to use it...)
 
-## Special Abilities 
+# Player
+A player is represented
 
-If a player decides to use a special ability they must select a player to use it on. After the ability has been used the players turn ends regardless of if they can still move.
-
-# Class specs
-
-* Assault
-  * Health - 10
-  * Damage - 10
-  * Weapon range - 15
-  * Movement speed - 10
-  * Jump Height - Brown  (Gonna need another way to kill snipers)
-
-* Tank
-  * Health - 20
-  * Damage - 2
-  * Weapon range - 8
-  * Movement speed - 7
-  * Jump Height - Blank
-
-* Sniper
-  * Health - 5
-  * Damage - 20
-  * Weapon range - 17
-  * Movement speed - 15
-  * Jump Height - Brown
-
-* Support
-  * Health - 5
-  * Damage - 5
-  * Weapon range - 15
-  * Movement speed - 15
-  * Jump Height - Blue
-
-Was it decided to only use two classes for simplicity?
-
-## Players
-
-Each player is given two domino pieces, one to represent a tank class, and one to represent an assault class type mech.
+**Stats**
+* Health - 10
+* Damage - 10
+* Weapon range - 15
+* Movement speed - 10
+* Jump Height - Brown  (Gonna need another way to kill snipers)
 
 ## Turn Order
 
@@ -66,13 +34,13 @@ At any point in the players turn they can decide to attack. A player is only all
 
 ## Defeating an Enemy Player
 
-Depending on which class the player has will determine how much health, damage, and range they have. In order to defeat another player they must damage them until their health is 0. (May add lives) 
-
-Kill em
+Depending on which class the player has will determine how much health, damage, and range they have. In order to defeat another player they must damage them until their health is 0. (May add lives).
 
 # Testing
 
 ## Iteration 1
+
+
 
 ### Setup
 
