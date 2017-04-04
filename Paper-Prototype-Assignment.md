@@ -41,14 +41,14 @@ If a player decides to use a special ability they must select a player to use it
 * Sniper
   * Health - 5
   * Damage - 20
-  * Weapon range - 6
+  * Weapon range - 17
   * Movement speed - 15
   * Jump Height - Brown
 
 * Support
   * Health - 5
   * Damage - 5
-  * Weapon range - 3
+  * Weapon range - 15
   * Movement speed - 15
   * Jump Height - Blue
 
