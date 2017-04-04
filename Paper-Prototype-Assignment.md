@@ -40,9 +40,11 @@ Depending on which class the player has will determine how much health, damage, 
 
 ## Iteration 1
 
-
+Wesley and I where quick to meet up around the center of the map. The combat quickly devolved into us hiding and ducking in and out of corners trying to shoot at each-other.
 
 ### Setup
+
+![Wesley's Map](http://i.imgur.com/vXvuZvE.jpg)
 
 ## Iteration 2
 
