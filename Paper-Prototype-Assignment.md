@@ -12,7 +12,7 @@ Iv seen some things .... and stuff man!
 
 ## Map
 
-The map is represented as a square grid (can change to hex grid). White squares are ground level, green squares are 1 height, blue squares are 2 heights and brown squares are 3 heights. Depending on the players class will determine if the player can jump to that height. No player can shoot though a wall if both players are on the same level and the wall is between them. 
+The map is represented as a square grid (can change to hex grid). White squares are ground level, green squares are lowest in height, blue squares are medium in heights and brown squares are highest height. Depending on the players class will determine if the player can jump to that height. No player can shoot though a wall if both players are on the same level and the wall is between them. 
 
 ## Height rules
 
@@ -29,28 +29,28 @@ If a player decides to use a special ability they must select a player to use it
   * Damage - 10
   * Weapon range - 15
   * Movement speed - 10
-  * Jump Height - 3  (Gonna need another way to kill snipers)
+  * Jump Height - Brown  (Gonna need another way to kill snipers)
 
 * Tank
   * Health - 20
   * Damage - 2
   * Weapon range - 8
   * Movement speed - 7
-  * Jump Height - 0
+  * Jump Height - Blank
 
 * Sniper
   * Health - 5
   * Damage - 20
   * Weapon range - 6
   * Movement speed - 15
-  * Jump Height - 3
+  * Jump Height - Brown
 
 * Support
   * Health - 5
   * Damage - 5
   * Weapon range - 3
   * Movement speed - 15
-  * Jump Height - 2
+  * Jump Height - Blue
 
 Was it decided to only use two classes for simplicity?
 
