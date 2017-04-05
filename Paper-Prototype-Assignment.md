@@ -41,9 +41,9 @@ Wesley and I where quick to meet up around the center of the map. The combat qui
 
 ## Iteration 2
 
-This round took more time to complete because we were afraid of encountering each other, thus the round took longer to finish.
+This round took more time to complete because we were afraid of encountering each other.
 
 ### Setup
 
-![Eli's Map](http://i.imgur.com/vXvuZvE.jpg)
+![Eli's Map](http://i.imgur.com/sv4njUo.jpg)
 
