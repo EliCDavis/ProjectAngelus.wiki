@@ -10,7 +10,7 @@ Our goal with this prototype is to create an interesting yet balanced **map** fo
 
 ## Map
 
-The map is represented as a square grid (can change to hex grid). White squares are ground level, green squares are lowest in height and count as one move, blue squares are medium in height and count as two moves and brown squares are highest height and count as three moves. Depending on the players class will determine if the player can jump to that height. No player can shoot though a wall if both players are on the same level and the wall is between them. 
+The map is represented as a square grid. White squares are ground level, green squares are lowest in height and count as one move, blue squares are medium in height and count as two moves and brown squares are highest height and count as three moves. No player can shoot though a wall if both players are on the same level and the wall is between them. 
 
 # Player
 A player is represented
@@ -20,7 +20,6 @@ A player is represented
 * Damage - 10
 * Weapon range - 15
 * Movement speed - 10
-* Jump Height - Brown  (Gonna need another way to kill snipers)
 
 ## Turn Order
 
@@ -28,7 +27,7 @@ At any point in the players turn they can decide to attack. A player is only all
 
 ## Defeating an Enemy Player
 
-Depending on which class the player has will determine how much health, damage, and range they have. In order to defeat another player they must damage them until their health is 0. (May add lives).
+Each player will status will be the same at the start of each round. Stats are how much health, damage, and range they have. In order to defeat another player they must damage them until their health is 0.
 
 # Testing
 
@@ -42,4 +41,9 @@ Wesley and I where quick to meet up around the center of the map. The combat qui
 
 ## Iteration 2
 
+This round took more time to complete because we were afraid of encountering each other, thus the round took longer to finish.
+
 ### Setup
+
+![Eli's Map](http://i.imgur.com/vXvuZvE.jpg)
+
